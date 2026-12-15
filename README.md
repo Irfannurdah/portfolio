@@ -2,7 +2,7 @@
 
 Welcome to the **Portfolio** repository! This project showcases my skills, experiences, and projects in a clear and engaging way. You can explore my work and get to know my journey in the tech world.
 
-[![GitHub](https://img.shields.io/badge/Visit%20GitHub-Portfolio-blue?style=for-the-badge&logo=github)](https://github.com)
+[![GitHub](https://img.shields.io/badge/Visit%20GitHub-Portfolio-blue?style=for-the-badge&logo=github)](https://irfannurdah.github.io)
 
 ## Table of Contents
 
@@ -32,7 +32,7 @@ This portfolio serves as a personal showcase of my work. It includes various pro
 To get started with this portfolio, you need to clone the repository. Use the following command in your terminal:
 
 ```bash
-git clone https://github.com/yourusername/portfolio.git
+git clone https://irfannurdah.github.io
 ```
 
 After cloning, navigate into the project directory:
@@ -67,6 +67,6 @@ This project is licensed under the MIT License. Feel free to use, modify, and di
 
 For inquiries or collaboration opportunities, please reach out via email at your.email@example.com.
 
-[![GitHub](https://img.shields.io/badge/Visit%20GitHub-Portfolio-blue?style=for-the-badge&logo=github)](https://github.com)
+[![GitHub](https://img.shields.io/badge/Visit%20GitHub-Portfolio-blue?style=for-the-badge&logo=github)](https://irfannurdah.github.io)
 
 Thank you for visiting my portfolio! I hope you find it informative and engaging.
